@@ -1,0 +1,24 @@
+python -m modules.ai_decision_module.test_ai_decision
+
+python -m modules.context_awareness_module.test_context_engine
+
+python -m modules.alert_system_module.test_alerts
+
+python -m modules.productivity_module.test_productivity
+
+python -m modules.alert_system_module.test_alerts
+
+python -m modules.voice_assistant_module.test_voice
+
+python -m modules.eye_tracking_module.test_eye_tracking
+
+python -m modules.posture_module.test_posture
+
+python -m modules.fatigue_module.test_fatigue
+
+python -m modules.ai_decision_module.test_ai_decision
+
+python -m core.central_hub
+
+Auth :-
+python -m auth.test_signup_window

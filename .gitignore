@@ -1,0 +1,86 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Confidential configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+secrets.json
+
+# Local databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Personal application data
+analytics_data.json
+productive_apps.json
+
+# AI model weights
+yolov8n.pt
+
+# Logs
+*.log
+logs/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Build files
+build/
+dist/
+*.spec
+
+# Private analytics and preferences
+analytics_data.json
+productive_apps.json
+
+# Local authentication development scripts
+/auth/test_auth.py
+/auth/test_forgot_password.py
+/auth/test_otp.py
+/auth/test_password_setup.py
+/auth/test_signup.py
+/auth/test_signup_window.py
+
+# Private SQLite databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Standalone module development scripts
+/modules/ai_decision_module/test_ai_decision.py
+/modules/alert_system_module/test_alerts.py
+/modules/context_awareness_module/test_context_engine.py
+/modules/eye_tracking_module/test_eye_tracking.py
+/modules/**/test_face_detection.py
+/modules/**/test_fatigue.py
+/modules/**/test_posture.py
+/modules/**/test_productivity.py
+/modules/**/test_screen_distance.py
+/modules/**/test_voice.py
+/modules/**/test_webcam.py
+
+# Local YOLO model weights
+yolov8n.pt
+
+# Operating system files
+Thumbs.db
+.DS_Store
